@@ -4,17 +4,14 @@
 
 <p align="center"><a href="README.md">🇬🇧 English version</a></p>
 
-Noir OLED + violet `#61008A`, repris du thème KDE « OLED Violet ».
+Noir graphite, icônes et texte blancs, aucune couleur : repris du thème KDE « Graphite » (avant : OLED Violet, toujours dans l'historique git).
 
 | Dossier | Extension | ID |
 |---|---|---|
-| `theme/` | **OLED Violet** — thème du navigateur (barres, onglets, champ d'adresse) | `ijefijobeglhilaepdlidhoccidilkjj` |
-| `pages/` | **OLED Violet – pages internes** — `helium://settings`, extensions, historique, téléchargements, flags… | `gedllacmkafonphbnjkaebplipiiaogi` |
+| `theme/` | **Graphite** — thème du navigateur (barres, onglets, champ d'adresse) | `ijefijobeglhilaepdlidhoccidilkjj` |
+| `pages/` | **Graphite – pages internes** — `helium://settings`, extensions, historique, téléchargements, flags… | `gedllacmkafonphbnjkaebplipiiaogi` |
 
 <p align="center"><img src="docs/helium-settings.png" width="100%" alt="Helium avec le thème"></p>
-
-<p align="center"><img src="docs/palette.png" width="100%" alt="palette"></p>
-
 ## Mise à jour automatique
 
 Chaque push sur `main` lance l'action **Publier** : elle signe les deux extensions,
@@ -23,7 +20,7 @@ Helium lit `update_url` dans les manifestes et installe la nouvelle version tout
 (quelques heures max, ou tout de suite avec « Mettre à jour » dans `helium://extensions`,
 mode développeur activé).
 
-Pour changer une couleur : modifier `theme/manifest.json` ou `pages/oled.css`, puis push.
+Pour changer une couleur : modifier `theme/manifest.json` ou `pages/graphite.css`, puis push.
 
 ## Installation (une fois)
 

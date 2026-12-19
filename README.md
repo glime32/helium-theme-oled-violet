@@ -4,22 +4,19 @@
 
 <p align="center"><a href="README.fr.md">🇫🇷 Version française</a></p>
 
-**OLED black + purple `#61008A` for the [Helium](https://github.com/imputnet/helium) browser, internal pages included, taken from my KDE color scheme "OLED Violet". Updates itself.**
+**Graphite black with white icons and text, no color at all, for the [Helium](https://github.com/imputnet/helium) browser, internal pages included, taken from my KDE theme "Graphite" (formerly OLED Violet, still in the git history). Updates itself.**
 
 <p align="center"><img src="docs/helium-settings.png" width="100%" alt="Helium with the theme"></p>
 
 | Folder | Extension | ID |
 |---|---|---|
-| `theme/` | **OLED Violet**: browser theme (toolbar, tabs, address bar) | `ijefijobeglhilaepdlidhoccidilkjj` |
-| `pages/` | **OLED Violet – pages internes**: `helium://settings`, extensions, history, downloads, flags… | `gedllacmkafonphbnjkaebplipiiaogi` |
-
-<p align="center"><img src="docs/palette.png" width="100%" alt="palette"></p>
-
+| `theme/` | **Graphite**: browser theme (toolbar, tabs, address bar) | `ijefijobeglhilaepdlidhoccidilkjj` |
+| `pages/` | **Graphite – pages internes**: `helium://settings`, extensions, history, downloads, flags… | `gedllacmkafonphbnjkaebplipiiaogi` |
 ## Auto-update
 
 Every push to `main` runs the **Publier** action: it signs both extensions (CRX3), writes `updates.xml` and publishes them to <https://glime32.github.io/helium-theme-oled-violet/>. Helium reads `update_url` from the manifests and installs the new version by itself.
 
-To change a color: edit `theme/manifest.json` or `pages/oled.css`, then push.
+To change a color: edit `theme/manifest.json` or `pages/graphite.css`, then push.
 
 ## Install (once)
 

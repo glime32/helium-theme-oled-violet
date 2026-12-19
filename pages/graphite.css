@@ -1,0 +1,127 @@
+/* Graphite — pages internes d'Helium (chrome:// affiché helium://), comme le thème KDE Graphite.
+   Les pages internes lisent leurs couleurs dans des variables CSS définies
+   sur <html> ; elles descendent dans les shadow DOM, donc les redéfinir ici suffit. */
+html:root:not(#graphite) {
+  --gr-fond: #0b0b0c;
+  --gr-haut: #151517;        /* champs, menus, dialogues */
+  --gr-haut-2: #1f1f22;
+  --gr-sel: #26262a;         /* élément de menu choisi */
+  --gr-blanc: #ededed;       /* accent : blanc, texte noir dessus */
+  --gr-noir: #0b0b0c;
+  --gr-trait: #5a5a60;
+  --gr-texte: #ededed;
+  --gr-texte-2: #8c8c91;
+
+  /* --- Fonds --- */
+  --color-sys-base: var(--gr-fond) !important;
+  --color-sys-surface: var(--gr-fond) !important;
+  --color-sys-surface1: var(--gr-fond) !important;
+  --color-sys-surface2: var(--gr-fond) !important;
+  --color-sys-surface3: var(--gr-haut) !important;
+  --color-sys-surface4: var(--gr-haut) !important;
+  --color-sys-surface5: var(--gr-haut) !important;
+  --color-sys-surface-section: var(--gr-fond) !important;
+  --color-sys-surface-container: var(--gr-fond) !important;
+  --color-sys-surface-container-low: var(--gr-fond) !important;
+  --color-sys-surface-container-lowest: var(--gr-fond) !important;
+  --color-sys-surface-container-high: var(--gr-haut) !important;
+  --color-sys-surface-container-highest: var(--gr-haut-2) !important;
+  --color-sys-base-container: var(--gr-fond) !important;
+  --color-sys-base-container-elevated: var(--gr-haut) !important;
+  --color-sys-neutral-container: var(--gr-haut) !important;
+  --color-sys-header: var(--gr-fond) !important;
+  --color-sys-header-inactive: var(--gr-fond) !important;
+  --color-sys-header-container: var(--gr-haut) !important;
+  --color-sys-header-container-inactive: var(--gr-haut) !important;
+  --color-sys-omnibox-container: var(--gr-haut) !important;
+  --color-webui-page-background: var(--gr-fond) !important;
+  --color-webui-card-background: var(--gr-fond) !important;
+  --color-webui-dialog-background: var(--gr-haut) !important;
+  --color-settings-webui-page-background: var(--gr-fond) !important;
+  --color-settings-info-card-background: var(--gr-haut) !important;
+  --cr-card-background-color: var(--gr-fond) !important;
+  --color-primary-background: var(--gr-fond) !important;
+  --color-window-background: var(--gr-fond) !important;
+  --color-dialog-background: var(--gr-haut) !important;
+  --color-menu-background: var(--gr-haut) !important;
+  --color-textfield-background: var(--gr-haut) !important;
+  --color-toolbar-search-field-background: var(--gr-haut) !important;
+  --color-subtle-emphasis-background: var(--gr-haut) !important;
+  --color-download-manager-item-background: var(--gr-fond) !important;
+  --color-nav-menu-item-background-selected: var(--gr-sel) !important;
+  --color-side-panel-background: var(--gr-fond) !important;
+  --color-side-panel-content-background: var(--gr-fond) !important;
+  --color-side-panel-card-background: var(--gr-haut) !important;
+  --color-tooltip-background: var(--gr-haut-2) !important;
+  --color-table-background: var(--gr-fond) !important;
+  --color-table-background-alternate: var(--gr-fond) !important;
+  --color-table-header-background: var(--gr-fond) !important;
+  --color-tree-background: var(--gr-fond) !important;
+  --color-css-system-window: var(--gr-fond) !important;
+  --color-css-system-scrollbar: var(--gr-fond) !important;
+
+  /* --- Accents : blanc, texte noir dessus --- */
+  --color-sys-primary: var(--gr-blanc) !important;
+  --color-sys-on-primary: var(--gr-noir) !important;
+  --color-sys-primary-container: var(--gr-blanc) !important;
+  --color-sys-on-primary-container: var(--gr-noir) !important;
+  --color-sys-tonal-container: var(--gr-blanc) !important;
+  --color-sys-on-tonal-container: var(--gr-noir) !important;
+  --color-sys-base-tonal-container: var(--gr-blanc) !important;
+  --color-sys-on-base-tonal-container: var(--gr-noir) !important;
+  --color-sys-tonal-outline: var(--gr-trait) !important;
+  --color-sys-gradient-primary: var(--gr-blanc) !important;
+  --color-sys-state-focus-ring: #c8c8cc !important;
+  --color-sys-state-ripple-primary: rgba(237, 237, 237, .16) !important;
+  --cr-checked-color: var(--gr-blanc) !important;
+  --cr-link-color: var(--gr-blanc) !important;
+  --cr-active-on-primary-background-color: rgba(237, 237, 237, .16) !important;
+  --cr-fallback-color-tonal-container: var(--gr-blanc) !important;
+  --cr-fallback-color-on-tonal-container: var(--gr-noir) !important;
+  --cr-fallback-color-tonal-outline: var(--gr-trait) !important;
+
+  --cr-fallback-color-primary: var(--gr-blanc) !important;
+  --cr-fallback-color-on-primary: var(--gr-noir) !important;
+
+  /* Boutons et menu de gauche (sinon le lavande de Chromium reste) */
+  --color-button-foreground: var(--gr-texte) !important;
+  --color-button-border: #3a3a3e !important;
+  --color-button-background-prominent: var(--gr-blanc) !important;
+  --color-button-foreground-prominent: var(--gr-noir) !important;
+  --color-button-background-tonal: var(--gr-blanc) !important;
+  --color-button-foreground-tonal: var(--gr-noir) !important;
+  --color-nav-menu-item-selected: var(--gr-texte) !important;
+  --color-radio-button-foreground-checked: var(--gr-blanc) !important;
+
+  /* Interrupteurs */
+  --color-toggle-button-track-on: var(--gr-blanc) !important;
+  --color-toggle-button-thumb-on: var(--gr-noir) !important;
+  --color-toggle-button-thumb-on-hover: #000000 !important;
+  --color-toggle-button-track-off: #2a2a2e !important;
+  --color-toggle-button-thumb-off: var(--gr-texte-2) !important;
+
+  /* Texte */
+  --cr-primary-text-color: var(--gr-texte) !important;
+  --cr-secondary-text-color: var(--gr-texte-2) !important;
+  --color-sys-on-surface: var(--gr-texte) !important;
+  --color-sys-on-surface-subtle: var(--gr-texte-2) !important;
+  --color-sys-on-surface-secondary: var(--gr-texte-2) !important;
+
+  background-color: var(--gr-fond) !important;
+  color-scheme: dark;
+}
+
+html:root:not(#graphite) body {
+  background-color: var(--gr-fond) !important;
+}
+
+/* helium://flags : la page a ses propres variables, posées sur <flags-app>.
+   Une règle du document posée sur l'hôte passe avant les :host de la page. */
+flags-app {
+  background: var(--gr-fond) !important;
+  --toolbar-color: var(--gr-fond) !important;
+  --input-background: var(--gr-haut) !important;
+  --interactive-color: var(--gr-blanc) !important;
+  --link-color: var(--gr-blanc) !important;
+  --focus-shadow-color: #c8c8cc !important;
+}

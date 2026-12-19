@@ -35,10 +35,10 @@ def main(version, base_url):
                 "<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>\n"
                 + "\n".join(apps) + "\n</gupdate>\n")
     with open(os.path.join(dist, "index.html"), "w") as f:
-        f.write(f"<!doctype html><meta charset='utf-8'><title>OLED Violet</title>"
-                f"<body style='background:#000;color:#ebebeb;font-family:sans-serif'>"
-                f"<h1 style='color:#d7adff'>OLED Violet {version}</h1><ul>"
-                + "".join(f"<li><a style='color:#d7adff' href='oled-violet-{n}.crx'>oled-violet-{n}.crx</a></li>" for n in EXTENSIONS)
+        f.write(f"<!doctype html><meta charset='utf-8'><title>Graphite</title>"
+                f"<body style='background:#0b0b0c;color:#ededed;font-family:sans-serif'>"
+                f"<h1>Graphite {version}</h1><ul>"
+                + "".join(f"<li><a style='color:#ededed' href='oled-violet-{n}.crx'>oled-violet-{n}.crx</a></li>" for n in EXTENSIONS)
                 + "</ul>")
 
 
