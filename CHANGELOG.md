@@ -2,6 +2,13 @@
 
 La version est posée par l'action Publier : 1.0.<numéro de la publication>.
 
+## 1.0.7 · Noir pur · 23/12/2026
+
+### Changé
+- Fond #0B0B0C → #000000 dans la barre, les onglets et les pages internes : sur un écran OLED, l'ancien fond se voyait gris.
+- Champs et menus #151517 → #0F0F11, survol #1F1F22 → #17171A, élément choisi #26262A → #1F1F22.
+- Le thème s'appelle « Graphite OLED ».
+
 ## 1.0.6 · Graphite · 19/12/2026
 
 ### Changé

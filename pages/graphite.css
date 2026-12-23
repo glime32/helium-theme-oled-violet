@@ -1,13 +1,13 @@
-/* Graphite — pages internes d'Helium (chrome:// affiché helium://), comme le thème KDE Graphite.
+/* Graphite — pages internes d'Helium (chrome:// affiché helium://), comme le thème KDE Oled.
    Les pages internes lisent leurs couleurs dans des variables CSS définies
    sur <html> ; elles descendent dans les shadow DOM, donc les redéfinir ici suffit. */
 html:root:not(#graphite) {
-  --gr-fond: #0b0b0c;
-  --gr-haut: #151517;        /* champs, menus, dialogues */
-  --gr-haut-2: #1f1f22;
-  --gr-sel: #26262a;         /* élément de menu choisi */
+  --gr-fond: #000000;
+  --gr-haut: #0f0f11;        /* champs, menus, dialogues */
+  --gr-haut-2: #17171a;
+  --gr-sel: #1f1f22;         /* élément de menu choisi */
   --gr-blanc: #ededed;       /* accent : blanc, texte noir dessus */
-  --gr-noir: #0b0b0c;
+  --gr-noir: #000000;
   --gr-trait: #5a5a60;
   --gr-texte: #ededed;
   --gr-texte-2: #8c8c91;

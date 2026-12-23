@@ -1,21 +1,21 @@
 {
   "manifest_version": 3,
-  "name": "Graphite",
+  "name": "Graphite OLED",
   "version": "1.0.0",
-  "description": "Noir graphite, icônes et texte blancs, sans couleur : repris du thème KDE Graphite.",
+  "description": "Noir pur, icônes et texte blancs, sans couleur : repris du thème KDE Graphite.",
   "update_url": "https://glime32.github.io/helium-theme-oled-violet/updates.xml",
   "theme": {
     "colors": {
-      "frame": [11, 11, 12],
-      "frame_inactive": [11, 11, 12],
-      "frame_incognito": [11, 11, 12],
-      "frame_incognito_inactive": [11, 11, 12],
-      "background_tab": [11, 11, 12],
-      "background_tab_inactive": [11, 11, 12],
-      "background_tab_incognito": [11, 11, 12],
-      "background_tab_incognito_inactive": [11, 11, 12],
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "frame_incognito": [0, 0, 0],
+      "frame_incognito_inactive": [0, 0, 0],
+      "background_tab": [0, 0, 0],
+      "background_tab_inactive": [0, 0, 0],
+      "background_tab_incognito": [0, 0, 0],
+      "background_tab_incognito_inactive": [0, 0, 0],
 
-      "toolbar": [11, 11, 12],
+      "toolbar": [0, 0, 0],
       "toolbar_text": [237, 237, 237],
       "toolbar_button_icon": [230, 230, 230],
 
@@ -25,15 +25,15 @@
       "tab_background_text_incognito": [140, 140, 145],
       "tab_background_text_incognito_inactive": [140, 140, 145],
 
-      "omnibox_background": [21, 21, 23],
+      "omnibox_background": [15, 15, 17],
       "omnibox_text": [237, 237, 237],
       "bookmark_text": [237, 237, 237],
 
-      "ntp_background": [11, 11, 12],
+      "ntp_background": [0, 0, 0],
       "ntp_text": [237, 237, 237],
       "ntp_link": [220, 220, 225],
-      "ntp_header": [21, 21, 23],
-      "ntp_section": [11, 11, 12]
+      "ntp_header": [15, 15, 17],
+      "ntp_section": [0, 0, 0]
     }
   }
 }
