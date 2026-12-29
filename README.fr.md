@@ -24,6 +24,8 @@ Pour changer une couleur : modifier `theme/manifest.json` ou `pages/graphite.css
 
 ## Installation (une fois)
 
+**Télécharger :** [dernière version](https://github.com/glime32/helium-theme-oled-violet/releases/latest), prêt à servir.
+
 Le glisser-déposer d'un `.crx` est refusé (`CRX_REQUIRED_PROOF_MISSING`) : Helium exige
 la signature du Web Store pour ce chemin. On passe par le lien direct à la place.
 
