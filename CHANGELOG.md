@@ -1,24 +1,26 @@
-# Notes de version
+# Release notes
 
-La version est posée par l'action Publier : 1.0.<numéro de la publication>.
+English · [Français](CHANGELOG.fr.md)
 
-## 1.0.7 · Noir pur · 23/12/2026
+The version number is set by the Publish action: 1.0.<publication number>.
 
-### Changé
-- Fond #0B0B0C → #000000 dans la barre, les onglets et les pages internes : sur un écran OLED, l'ancien fond se voyait gris.
-- Champs et menus #151517 → #0F0F11, survol #1F1F22 → #17171A, élément choisi #26262A → #1F1F22.
-- Le thème s'appelle « Graphite OLED ».
+## 1.0.7 · Pure black · 23/12/2026
+
+### Changed
+- Background #0B0B0C → #000000 in the toolbar, tabs and internal pages: on an OLED screen the old background looked grey.
+- Fields and menus #151517 → #0F0F11, hover #1F1F22 → #17171A, selected item #26262A → #1F1F22.
+- The theme is now called “Graphite OLED”.
 
 ## 1.0.6 · Graphite · 19/12/2026
 
-### Changé
-- Les deux extensions passent du violet au thème KDE « Graphite » : fond #0B0B0C, texte et icônes blancs (#EDEDED), onglets en arrière-plan gris (#8C8C91), barre d'adresse active #151517.
-- Pages internes : accents, liens, cases et interrupteurs en blanc, texte noir dessus ; menu de gauche sélectionné en gris #26262A ; boutons sans le lavande de Chromium.
-- Icône des pages internes : palette blanche sur fond graphite.
-- Feuille renommée `oled.css` → `graphite.css`.
+### Changed
+- Both extensions move from purple to the KDE “Graphite” theme: background #0B0B0C, white text and icons (#EDEDED), grey background tabs (#8C8C91), active address bar #151517.
+- Internal pages: white accents, links, checkboxes and switches, black text on them; selected left menu entry in grey #26262A; buttons without Chromium's lavender.
+- Internal pages icon: white palette on a graphite background.
+- Stylesheet renamed `oled.css` → `graphite.css`.
 
-### Connu
-- Le liseré de la barre d'adresse quand on tape garde la couleur de Chromium : un thème ne peut pas le changer.
+### Known issue
+- The address bar outline while typing keeps Chromium's color: a theme cannot change it.
 
-## 1.0.5 et avant · OLED Violet
-- Noir OLED et violet #61008A (voir l'historique git).
+## 1.0.5 and earlier · OLED Violet
+- OLED black and purple #61008A (see the git history).
